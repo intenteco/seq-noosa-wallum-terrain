@@ -26,3 +26,13 @@ artifacts:
   primary_10d: "dist/seq-noosa-wallum-terrain-pbr.10d"
   gtop_q42: "dist/seq-noosa-wallum-terrain-gtop.q42"
   lore_q42: "dist/taxon.q42"
+odrl_policy:
+  policy_id: "PC-PAYDOWN-1.0"
+  attribution_required: true
+  free_for_natural_persons: true
+  perpetual_fees_prohibited: true
+  author_attribution: "Copyright (c) 2026 Timothy Charles Holborn (CC BY-NC-ND 4.0)"
+maturity_tier: "M0"
+provenance:
+  was_derived_from: "urn:sha256:b37a92360a6d440e806d2325da4e5c431a677e52670f4f8451961f4f3ef594c0"
+  pre_upgrade_sha256: "b37a92360a6d440e806d2325da4e5c431a677e52670f4f8451961f4f3ef594c0"
