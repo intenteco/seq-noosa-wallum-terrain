@@ -19,7 +19,7 @@
       2.582200050354004,
       0.0
     ],
-    "colors": "canonical-SurfaceReading",
+    "colors": "absent-renderer-default",
     "field_representation": "QuantizedMesh",
     "holo_segment_count": 24,
     "lighting": {
@@ -50,8 +50,8 @@
     "screen_space_ao_samples": 12,
     "screen_space_ao_strength": 0.75,
     "shadows_available": true,
-    "tangents": "absent-renderer-derived",
-    "texture_coordinates": "absent",
+    "tangents": "authored",
+    "texture_coordinates": "authored-UV01",
     "triangle_count": 2448,
     "vertex_count": 1232,
     "vertical_tan_half_fov": 0.4142135679721832
@@ -60,16 +60,19 @@
   "schema": "synth.native-10d-preview/v1",
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
-    "bytes": 43392,
-    "path": "\\/?/<workspace>/eco-intent/seq-noosa-wallum-terrain/dist/seq-noosa-wallum-terrain.10d",
-    "sha256": "1285c6c96c5420ce3b17daa27b4644342762b69a785aeb964d8edb26349bf11e"
+    "bytes": 383744,
+    "path": "\\\\?\\C:\\synth-output\\scratch\\ecointent_stage\\seq-noosa-wallum-terrain\\subd\\export\\seq-noosa-wallum-terrain-pbr.10d",
+    "sha256": "6200a11f05ed56bb0d0ead2b0e3c249afd15433b2bdf85e4ffc304c4a3a6cbd0"
   },
   "textures": {
-    "status": "no HMC supplied; renderer fallback textures may be used"
+    "auto_discovered": false,
+    "requested": 0,
+    "resident": 0,
+    "status": "no external MAT4 textures referenced"
   },
   "views": [
     {
-      "bytes": 367749,
+      "bytes": 4792076,
       "camera_distance_applied": 57.734901428222656,
       "camera_distance_requested": 57.734901428222656,
       "camera_pitch": 0.2800000011920929,
@@ -81,11 +84,11 @@
       "camera_yaw": 0.7200000286102295,
       "file": "three-quarter-view-assumed.png",
       "height": 2048,
-      "sha256": "7b7afd4e78a88304018e2118691ff480daca42b28a7b282637ea1ca5204516cc",
+      "sha256": "2f7e646d370993e5cde954368349b2a23d291b982e6c095ac024d64f6a7bb5b6",
       "width": 2048
     },
     {
-      "bytes": 212401,
+      "bytes": 4743470,
       "camera_distance_applied": 57.734901428222656,
       "camera_distance_requested": 57.734901428222656,
       "camera_pitch": 0.11999999731779099,
@@ -97,11 +100,11 @@
       "camera_yaw": 1.5707963705062866,
       "file": "side-view-assumed.png",
       "height": 2048,
-      "sha256": "76d7a4720428b4fe80093dd2a52b0482533beb7373c024af556d427f5339b06e",
+      "sha256": "a71016eabb5dafbb99eaee0b3ab34412e4fff5dc5fb5937d116b13d92f0d675a",
       "width": 2048
     },
     {
-      "bytes": 206095,
+      "bytes": 4735295,
       "camera_distance_applied": 57.734901428222656,
       "camera_distance_requested": 57.734901428222656,
       "camera_pitch": 0.11999999731779099,
@@ -113,11 +116,8 @@
       "camera_yaw": 0.0,
       "file": "front-view-assumed.png",
       "height": 2048,
-      "sha256": "9f5a1f9e6fb2b3a51705a04a486735aa3ba5406d8e8b678b405418ca3b264988",
+      "sha256": "70d2f2e00955d388dd306a77d1126d644f04a21e5a9a36fb2684e689c70c4f71",
       "width": 2048
     }
-  ],
-  "work_packet": "TW-10",
-  "slug": "seq-noosa-wallum-terrain",
-  "inspected_by_generator": false
+  ]
 }
