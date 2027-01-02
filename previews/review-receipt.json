@@ -61,7 +61,7 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 383680,
-    "path": "\\\\?\\C:\\github\\eco-intent\\seq-noosa-wallum-terrain\\dist\\seq-noosa-wallum-terrain-pbr.10d",
+    "path": "seq-noosa-wallum-terrain/dist/seq-noosa-wallum-terrain-pbr.10d",
     "sha256": "4618ca8be02a79e25fe424331f03c7ed874b3d9977f1913fe3ebedfbf64dcc3c"
   },
   "textures": {
